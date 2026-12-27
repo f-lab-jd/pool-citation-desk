@@ -1,0 +1,1316 @@
+[
+ {
+  "kind": "top-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools?page=1&sort=h24_volume_usd_desc",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:39Z",
+  "observedAt": "2026-12-27T20:48:39Z",
+  "raw": "fe17fe30e6f11eee6d15497aefdb87deef14f3d9d58acdedc6df4959387c85c5.json"
+ },
+ {
+  "kind": "top-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools?page=2&sort=h24_volume_usd_desc",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:40Z",
+  "observedAt": "2026-12-27T20:48:40Z",
+  "raw": "a09e6d6358d9b8c6e1a80cd8255ae9dcd99edb0e2fd3311eaac6d55b59cd36c0.json"
+ },
+ {
+  "kind": "top-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools?page=3&sort=h24_volume_usd_desc",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:40Z",
+  "observedAt": "2026-12-27T20:48:41Z",
+  "raw": "86f9698826e1a0713c45ae998e388ab03a8b02685a1fbbaeda4bdc6ad0d4c60e.json"
+ },
+ {
+  "kind": "top-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools?page=4&sort=h24_volume_usd_desc",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:41Z",
+  "observedAt": "2026-12-27T20:48:41Z",
+  "raw": "745151580d7aa6921542d6b6173835ca50fadd0cc3ffc2a814c4c3d90ddbb256.json"
+ },
+ {
+  "kind": "top-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/pools?page=5&sort=h24_volume_usd_desc",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:42Z",
+  "observedAt": "2026-12-27T20:48:42Z",
+  "raw": "7c9334523d1649c36645f19eff75f5fbcc2b5be4cfb00e998ebd25778636aaf5.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:42Z",
+  "observedAt": "2026-12-27T20:48:42Z",
+  "raw": "ccca31bd8f3e3c71a2d525b17e9d6af20bdec669a737f2d7204e918042a37796.json",
+  "mint": "L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:43Z",
+  "observedAt": "2026-12-27T20:48:43Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:43Z",
+  "observedAt": "2026-12-27T20:48:44Z",
+  "raw": "69456e9b075e5eed87511cc7f1924222e82c0feab51bf5e4be9b946884ea646a.json",
+  "mint": "RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:44Z",
+  "observedAt": "2026-12-27T20:48:44Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:44Z",
+  "observedAt": "2026-12-27T20:48:45Z",
+  "raw": "c6b14b33f718c047121c2dfc2dce1436225604bb435a2c0728e7eb61927dbfb1.json",
+  "mint": "yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:45Z",
+  "observedAt": "2026-12-27T20:48:45Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4FXXin2q7Zo7ytYofNH6BTzx4zGVAsQScUD98wbuMoLr/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:45Z",
+  "observedAt": "2026-12-27T20:48:46Z",
+  "raw": "b54acdfc98dfd3c3ae3296bfa73810242b50899ec07eca28312bad989951142a.json",
+  "mint": "4FXXin2q7Zo7ytYofNH6BTzx4zGVAsQScUD98wbuMoLr",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=4FXXin2q7Zo7ytYofNH6BTzx4zGVAsQScUD98wbuMoLr&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:46Z",
+  "observedAt": "2026-12-27T20:48:46Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6mDtJN2bDC8CSh4PqWGbgciBQY7bqGP44NJ4uKcDDuRY/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:46Z",
+  "observedAt": "2026-12-27T20:48:47Z",
+  "raw": "39932dde676535c9f6b82a3548c8821462e5c5b26b3cc304998ea9103b89c3f2.json",
+  "mint": "6mDtJN2bDC8CSh4PqWGbgciBQY7bqGP44NJ4uKcDDuRY",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=6mDtJN2bDC8CSh4PqWGbgciBQY7bqGP44NJ4uKcDDuRY&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:47Z",
+  "observedAt": "2026-12-27T20:48:47Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/FpCHEUHfgJip2sT1uz3PyZjuuyizei7GHQYGmHjiwDDH/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:47Z",
+  "observedAt": "2026-12-27T20:48:48Z",
+  "raw": "20368b16ab87323c76d922d5403af9911dfeb50d556a5236b9c86048d96bfe19.json",
+  "mint": "FpCHEUHfgJip2sT1uz3PyZjuuyizei7GHQYGmHjiwDDH",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=FpCHEUHfgJip2sT1uz3PyZjuuyizei7GHQYGmHjiwDDH&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:48Z",
+  "observedAt": "2026-12-27T20:48:48Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/64c2aAXHuR5XnqivtTKRmTcWhvQzgZ388cixpyvZ9s6f/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:48Z",
+  "observedAt": "2026-12-27T20:48:49Z",
+  "raw": "dc2c48583ed99b226dadbdafc2d11af3937a22627e2ad27343db37057cfe7341.json",
+  "mint": "64c2aAXHuR5XnqivtTKRmTcWhvQzgZ388cixpyvZ9s6f",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=64c2aAXHuR5XnqivtTKRmTcWhvQzgZ388cixpyvZ9s6f&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:49Z",
+  "observedAt": "2026-12-27T20:48:49Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:49Z",
+  "observedAt": "2026-12-27T20:48:50Z",
+  "raw": "4b2b5593fa0398816ad94f956585b09379e050513f845af21785b3bdf936ab8b.json",
+  "mint": "SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:50Z",
+  "observedAt": "2026-12-27T20:48:50Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/C7yC2J5ebp2Lpq2ysUbe6krMn6kHo6Pn7B1Fng3rBzi9/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:50Z",
+  "observedAt": "2026-12-27T20:48:51Z",
+  "raw": "d3703f0e7660947963ac7818a7e30fe760ad2af7180c25162de0f12816a48b26.json",
+  "mint": "C7yC2J5ebp2Lpq2ysUbe6krMn6kHo6Pn7B1Fng3rBzi9",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=C7yC2J5ebp2Lpq2ysUbe6krMn6kHo6Pn7B1Fng3rBzi9&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:51Z",
+  "observedAt": "2026-12-27T20:48:51Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BssagLGbtZas4yVkPzBxmLa3eXxSrX2EALoa3ZZ2JrEy/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:51Z",
+  "observedAt": "2026-12-27T20:48:52Z",
+  "raw": "beb424326bde2712ac29b247d674c561ac673f1681188b14a26cb134d955db6f.json",
+  "mint": "BssagLGbtZas4yVkPzBxmLa3eXxSrX2EALoa3ZZ2JrEy",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=BssagLGbtZas4yVkPzBxmLa3eXxSrX2EALoa3ZZ2JrEy&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:52Z",
+  "observedAt": "2026-12-27T20:48:52Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2A4q9GzgRHo8MQr79nHxEe9cd2Ecc9aSnF5Y76HSpTYW/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:52Z",
+  "observedAt": "2026-12-27T20:48:52Z",
+  "raw": "0219118f122019239ff1de74119810caef60e017ce3cf80a6f2e4e4c42789eb7.json",
+  "mint": "2A4q9GzgRHo8MQr79nHxEe9cd2Ecc9aSnF5Y76HSpTYW",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=2A4q9GzgRHo8MQr79nHxEe9cd2Ecc9aSnF5Y76HSpTYW&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:53Z",
+  "observedAt": "2026-12-27T20:48:53Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/3zY7aStHxT3t3CJoCqxZC2s34LzSSAEaY3wrD32dXRqM/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:53Z",
+  "observedAt": "2026-12-27T20:48:53Z",
+  "raw": "60556de9bd4d8b45e9fea2bd9d527777ed5a4a48f93a90a3481ad1941ece8a77.json",
+  "mint": "3zY7aStHxT3t3CJoCqxZC2s34LzSSAEaY3wrD32dXRqM",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=3zY7aStHxT3t3CJoCqxZC2s34LzSSAEaY3wrD32dXRqM&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:54Z",
+  "observedAt": "2026-12-27T20:48:54Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:54Z",
+  "observedAt": "2026-12-27T20:48:54Z",
+  "raw": "c6776aeed67a04700e953a35a747448a41202e8d5e2c46a0ec1525a6433d4f21.json",
+  "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:55Z",
+  "observedAt": "2026-12-27T20:48:55Z",
+  "raw": "0e8a32a0d0b91f4fcd743b906ad60f733f3885e5addbd2a917bc0411fe48796b.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:55Z",
+  "observedAt": "2026-12-27T20:48:56Z",
+  "raw": "320b65725e538a5306277075c56c1e323da5801714793f5cca58135ad6264e83.json",
+  "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:56Z",
+  "observedAt": "2026-12-27T20:48:56Z",
+  "raw": "ff53d675c0ba01ca5654266929f2acf78597135111efd8c8ab1f0ddaacb5a97d.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/ECxtTJCPqoZ6QqMn8LwK4RFdgoPU8mv7RXthe1Qg2ZmZ/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:56Z",
+  "observedAt": "2026-12-27T20:48:56Z",
+  "raw": "90edc539e503bf1bc3d0098d6f59459a39eb0c51627e8fbb880ff719fdc1f2e7.json",
+  "mint": "ECxtTJCPqoZ6QqMn8LwK4RFdgoPU8mv7RXthe1Qg2ZmZ",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=ECxtTJCPqoZ6QqMn8LwK4RFdgoPU8mv7RXthe1Qg2ZmZ&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:57Z",
+  "observedAt": "2026-12-27T20:48:57Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/FEHcKpTEkcKpzhcfLgTC5Ejn4vM5ajrVPUm9Z2nWUV7M/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:57Z",
+  "observedAt": "2026-12-27T20:48:57Z",
+  "raw": "a8cfdf67445d4ecbec1576f2ba991ff3aa020173d98959e494a8a66a79112136.json",
+  "mint": "FEHcKpTEkcKpzhcfLgTC5Ejn4vM5ajrVPUm9Z2nWUV7M",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=FEHcKpTEkcKpzhcfLgTC5Ejn4vM5ajrVPUm9Z2nWUV7M&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:58Z",
+  "observedAt": "2026-12-27T20:48:58Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/AuzWsPKMy7zVY96Hnnff9683q5hTm2fNiyCVcjkzbzLf/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:58Z",
+  "observedAt": "2026-12-27T20:48:58Z",
+  "raw": "7c0aad89649247b14d8f4a01162de90afcceba37fa5ba0de11974e7ffabc4be4.json",
+  "mint": "AuzWsPKMy7zVY96Hnnff9683q5hTm2fNiyCVcjkzbzLf",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=AuzWsPKMy7zVY96Hnnff9683q5hTm2fNiyCVcjkzbzLf&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:59Z",
+  "observedAt": "2026-12-27T20:48:59Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/FZPmtN49WkbmxThq8Y5snYEAYZDFrgUAmM7weM5dCNHm/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:48:59Z",
+  "observedAt": "2026-12-27T20:48:59Z",
+  "raw": "9e5df8c1f0fdf069a3317f33c825d47371e74f0d6baa402bed5843ce44e0b22c.json",
+  "mint": "FZPmtN49WkbmxThq8Y5snYEAYZDFrgUAmM7weM5dCNHm",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=FZPmtN49WkbmxThq8Y5snYEAYZDFrgUAmM7weM5dCNHm&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:00Z",
+  "observedAt": "2026-12-27T20:49:00Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8YjHiFxfL2KZU7D1fG81GxYCf18XM14auycjt7mPfoyk/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:00Z",
+  "observedAt": "2026-12-27T20:49:00Z",
+  "raw": "e86604911aef6ac86c17c8584529a50b1cd12f6b4702a79c87b3224ed0447308.json",
+  "mint": "8YjHiFxfL2KZU7D1fG81GxYCf18XM14auycjt7mPfoyk",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=8YjHiFxfL2KZU7D1fG81GxYCf18XM14auycjt7mPfoyk&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:01Z",
+  "observedAt": "2026-12-27T20:49:01Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8454jxExsRzR71AD7fEioJkWGaQfeXWGy163GMs8XrMs/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:01Z",
+  "observedAt": "2026-12-27T20:49:01Z",
+  "raw": "639b791a44869f6644bb88f7a67bd65145f6674631379ade159bb48a92b64e0f.json",
+  "mint": "8454jxExsRzR71AD7fEioJkWGaQfeXWGy163GMs8XrMs",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=8454jxExsRzR71AD7fEioJkWGaQfeXWGy163GMs8XrMs&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:02Z",
+  "observedAt": "2026-12-27T20:49:02Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GbCpvCwvQuzjFMZm8UenaGrYCSKr2MJnb2gKjsFbDuXk/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:02Z",
+  "observedAt": "2026-12-27T20:49:02Z",
+  "raw": "d7812cc0b405ce78c626469ddd4faae943569f3b07a88fa8dcfee81463234a06.json",
+  "mint": "GbCpvCwvQuzjFMZm8UenaGrYCSKr2MJnb2gKjsFbDuXk",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=GbCpvCwvQuzjFMZm8UenaGrYCSKr2MJnb2gKjsFbDuXk&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:03Z",
+  "observedAt": "2026-12-27T20:49:03Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/57wmUnszQzBxnBUi1GAhT4xgFCvtMP8uzVZxLZUN7AV1/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:03Z",
+  "observedAt": "2026-12-27T20:49:03Z",
+  "raw": "540dca71a55d6f51f2e6f2a918ee8641bba375a12ef84d609b3b158fa3907eb3.json",
+  "mint": "57wmUnszQzBxnBUi1GAhT4xgFCvtMP8uzVZxLZUN7AV1",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=57wmUnszQzBxnBUi1GAhT4xgFCvtMP8uzVZxLZUN7AV1&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:04Z",
+  "observedAt": "2026-12-27T20:49:04Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6Kw24aUpRvkzqVpqnAVBCGQ9J5Yk3Faa2tjpbh35zSph/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:04Z",
+  "observedAt": "2026-12-27T20:49:04Z",
+  "raw": "ebe898418b712453e819899b305a083354306af1319796c7c2849fad96a1d97e.json",
+  "mint": "6Kw24aUpRvkzqVpqnAVBCGQ9J5Yk3Faa2tjpbh35zSph",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=6Kw24aUpRvkzqVpqnAVBCGQ9J5Yk3Faa2tjpbh35zSph&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:05Z",
+  "observedAt": "2026-12-27T20:49:05Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/9CAtey2HXsRTLmy7FNh3NM1HFaF429W4DuFTGgDZ2nwB/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:05Z",
+  "observedAt": "2026-12-27T20:49:05Z",
+  "raw": "2c614b4c8e7daf4605524155b0c099a0686484f82ee2e48a83c158497a112232.json",
+  "mint": "9CAtey2HXsRTLmy7FNh3NM1HFaF429W4DuFTGgDZ2nwB",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=9CAtey2HXsRTLmy7FNh3NM1HFaF429W4DuFTGgDZ2nwB&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:06Z",
+  "observedAt": "2026-12-27T20:49:06Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/F4TBbqdsEmfCV8442cU8piJp3Nt3qCQfFnAEjk67hb7U/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:06Z",
+  "observedAt": "2026-12-27T20:49:06Z",
+  "raw": "1bd3b11232221a8c39ee03bf1ce9503eb5f72c6cd95b5e1b77cb0b19a691df89.json",
+  "mint": "F4TBbqdsEmfCV8442cU8piJp3Nt3qCQfFnAEjk67hb7U",
+  "cohort": "volume leader"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=F4TBbqdsEmfCV8442cU8piJp3Nt3qCQfFnAEjk67hb7U&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:07Z",
+  "observedAt": "2026-12-27T20:49:07Z",
+  "raw": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:07Z",
+  "observedAt": "2026-12-27T20:49:07Z",
+  "raw": "c213824c0bccb8cb3f46c689326a3a7143dac6365c0e8fa93efeea6798e4aae6.json",
+  "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:08Z",
+  "observedAt": "2026-12-27T20:49:08Z",
+  "raw": "7bfbb01633cb53cc4a7610d73d7e4eb0ce6ba3fbd16811cb6849e62c44f5fd4c.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:08Z",
+  "observedAt": "2026-12-27T20:49:08Z",
+  "raw": "d137a8369db5a0ba99a801c66cdd1797b7f1754230473f0e25accf4391f56f6d.json",
+  "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:09Z",
+  "observedAt": "2026-12-27T20:49:09Z",
+  "raw": "a0120fad30fda9f8667202b203b4822efcd06313201a655f244b669842ddbbcb.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:09Z",
+  "observedAt": "2026-12-27T20:49:09Z",
+  "raw": "aa52fae592b92ce0ac1659d6522197253ffc949e586680ddfaf1c0fd52482b79.json",
+  "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:10Z",
+  "observedAt": "2026-12-27T20:49:10Z",
+  "raw": "eea7d70afbfc079d9202c99a2fffdbc5500308226d1f9c4118834c8bd6e3d120.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:10Z",
+  "observedAt": "2026-12-27T20:49:11Z",
+  "raw": "9f14f88c875db25e1bc182b062c3ec0fb1fee4a37d335edef409ad56139d7420.json",
+  "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:11Z",
+  "observedAt": "2026-12-27T20:49:11Z",
+  "raw": "5b7bf9d3c5724330878b5a50312fda1b0cac04ab6ea957c0d9a36cc4228f3031.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:11Z",
+  "observedAt": "2026-12-27T20:49:12Z",
+  "raw": "bba7bb3adde3ea24035aab828e13d198221a569d043ffc2cfe012927b17a2293.json",
+  "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:12Z",
+  "observedAt": "2026-12-27T20:49:12Z",
+  "raw": "e3a5c49e8996faf11fbda96e4bcad1d822117bb5c3b5fff6d17a38412a12decc.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:12Z",
+  "observedAt": "2026-12-27T20:49:13Z",
+  "raw": "54d3325a4d00f77fa61b7e72727aa519ac23437a79cbeaa28eea13e8970ea701.json",
+  "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:13Z",
+  "observedAt": "2026-12-27T20:49:13Z",
+  "raw": "20521b3d9ff1b01a769deae698847f4b820c49341c830236f445627af459f147.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:13Z",
+  "observedAt": "2026-12-27T20:49:14Z",
+  "raw": "49e4ceb06edc9b502477fb0349f195c2ccc77fe4d0ef0845ffc6ec96e9adb970.json",
+  "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:14Z",
+  "observedAt": "2026-12-27T20:49:14Z",
+  "raw": "dd4e4b65ebe58bddec06c73458ccc109c63d7d667d6085e2bcf70dd59e17bc2d.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:14Z",
+  "observedAt": "2026-12-27T20:49:15Z",
+  "raw": "9997feaec5ff4675037c785c4559c418611afc678e6a01e8221483b597e72801.json",
+  "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:15Z",
+  "observedAt": "2026-12-27T20:49:15Z",
+  "raw": "f52b24bfa0655d0ceea46741552dc959f37b92248242fdc7b2b4cf2b46d1cac4.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:15Z",
+  "observedAt": "2026-12-27T20:49:16Z",
+  "raw": "5207566c276bd6740b2b8e87de7ab7aa08a690fbdc2cd24a8ba33954a99122ab.json",
+  "mint": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:16Z",
+  "observedAt": "2026-12-27T20:49:16Z",
+  "raw": "0dcfbefd39a0a7dde82d9ef70c8af61f0ed9ad52fb4127a0b9dabce77121f695.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:17Z",
+  "observedAt": "2026-12-27T20:49:17Z",
+  "raw": "be93b74fe9eb1bc26c86bb6dd6242b8b0af222c3db86e6d245328a8d2492762c.json",
+  "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:17Z",
+  "observedAt": "2026-12-27T20:49:17Z",
+  "raw": "3bd904a7cdd2aa26159d29f896e540bde71db6470d7ce393e9c20008120f2797.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:18Z",
+  "observedAt": "2026-12-27T20:49:18Z",
+  "raw": "525dab9b72bb9c4234ae37eeb89d34e32985b4d1f45eb3829a59d24bcff57bd9.json",
+  "mint": "TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:18Z",
+  "observedAt": "2026-12-27T20:49:18Z",
+  "raw": "f6c5edf6f2ca147263aa780eaf7db9f81912a3a4f5a1a58db2fbd984242fa1c1.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:19Z",
+  "observedAt": "2026-12-27T20:49:19Z",
+  "raw": "f68ec0af8b6fad02d406884dfbc2620ad4080a0c2f313207d884254955c43069.json",
+  "mint": "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:20Z",
+  "observedAt": "2026-12-27T20:49:20Z",
+  "raw": "aab77635dd2d8e883c12bd40860a0418ea3892f474a58646c2b16b1074195de7.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:20Z",
+  "observedAt": "2026-12-27T20:49:20Z",
+  "raw": "33da372daae1168a5f71763b97eb7ab31d06f32bed7dc295f80ec957fb9c3b9a.json",
+  "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:21Z",
+  "observedAt": "2026-12-27T20:49:21Z",
+  "raw": "78e09e31d95972cdb7f6a443b565d0e33d9dd4a19736e115ce0b9299b21d1c99.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:21Z",
+  "observedAt": "2026-12-27T20:49:21Z",
+  "raw": "bb2dc5c98651ccb4fd1e54ef03701b999e169a15fb7161eea84b315a0123a94a.json",
+  "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:22Z",
+  "observedAt": "2026-12-27T20:49:22Z",
+  "raw": "3102f85d33754a2d3a30e84f6f1fdf2ad43f5775d3c4f310b18a35e503b07ba4.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:22Z",
+  "observedAt": "2026-12-27T20:49:23Z",
+  "raw": "56417eeeb4cfc922b3e785b1ba776db36668ea7465a7fcaa590c07c98c0d2071.json",
+  "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:23Z",
+  "observedAt": "2026-12-27T20:49:23Z",
+  "raw": "51ed2f45a2cfe631eff643581fb6cbbd3d91d6b07714863f62c8b27a0f18b78e.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:23Z",
+  "observedAt": "2026-12-27T20:49:24Z",
+  "raw": "6cd34bd7990df3fac82b3bf052f29c95385d94dc2ca221f228c461c59e5e41e2.json",
+  "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:24Z",
+  "observedAt": "2026-12-27T20:49:24Z",
+  "raw": "1956deec5ead332790e9657fcc3aa539b0abddc7124e24700fe7b481a1307681.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:24Z",
+  "observedAt": "2026-12-27T20:49:25Z",
+  "raw": "40b668e877da48df76676b3b2309a7d900f8a13f35e48ff400d083cacb8c8137.json",
+  "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:25Z",
+  "observedAt": "2026-12-27T20:49:25Z",
+  "raw": "b80238b65615eac083246794ecdf699f137e953df4b8cc706e0ac2cd35999ac3.json"
+ },
+ {
+  "kind": "token-pools",
+  "source": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/WENWENvqqNya429ubCdR81ZmD69brwQaaBYY6p3LCpk/pools?page=1",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:25Z",
+  "observedAt": "2026-12-27T20:49:26Z",
+  "raw": "4ad49d5ab9c1456ea3b01d451d2bd8e35b94d0d57c313a9ee8db3755646caa88.json",
+  "mint": "WENWENvqqNya429ubCdR81ZmD69brwQaaBYY6p3LCpk",
+  "cohort": "established"
+ },
+ {
+  "kind": "coingecko-price",
+  "source": "https://pro-api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=WENWENvqqNya429ubCdR81ZmD69brwQaaBYY6p3LCpk&vs_currencies=usd&include_last_updated_at=true",
+  "method": "GET",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:26Z",
+  "observedAt": "2026-12-27T20:49:26Z",
+  "raw": "5147be7fed8a89dd01b76a882692358957fcfa8f2272db61a37dbe558759b1bd.json"
+ },
+ {
+  "kind": "solana-rpc",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:26Z",
+  "observedAt": "2026-12-27T20:49:27Z",
+  "raw": "f5b1630039a5ef46e1dba1c01d4b89ab3b121d0b3d99c097c53881d81941b56a.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getMultipleAccounts",
+   "params": [
+    [
+     "5GWbzSyKEvK6RoNTjANpULJ57ZeCLfvpdn2jz7QnY89a",
+     "3s32rWGuQTGStVCtGBNcBBhXGRnKT6gxKtbiCnG9y5Ln",
+     "9UL3KPsFh8QsqEt3dA1rqeYSnR5EMhVfdkTTCpmYwxPh",
+     "2a6Ju2Pvk4PBM2ufxNHmZNiTxCCPJvxTTeWBhD1Cvffw",
+     "59qVCM5YsmbaPwuQGjjseVh9FeFHGcVsMnguL1KCNmUs",
+     "AVRGEeY9prppfiRUXU9KCeaHQPmvzkF7k3VKMgXMuW7a",
+     "6Y7jDvmdTKffVfH8Ec2TqQLbcMo28wGFkbvzT87KJLnQ",
+     "7g7kuTkDZrCTfovuFPwNkeZTKtKsJ9NbctFzu5fMhPWV",
+     "EYLViiswUStLSeZ4NTWB7BUeuX5MCxJchYZGRYg3ekVw",
+     "2ECAVs4Cpa9nf76YFHfwZEpEtiR84WevWVJx8w3EWBDu",
+     "HZo3cJWP52mHZZUqXjiwFZiG3PNPrbYqhcx2pWTncRmk",
+     "FsxCBymCLD72AZF449yYW1PN7VgJgnqcr69BWyQNQwy9",
+     "7q6qU4YzceHrpwd5cL3VR5sj2HDYWWCaY7he4ojGg9fC",
+     "DfbqG5R4SewZsoV9eZyRDrcKzy6ujvkHWNh6xWCLitXc",
+     "99gCA5vEq5J7UZXzR7aG47C8o4PyFtbVTZUAidNnzNQg",
+     "BCEuG7R6L9jWYSc66EtCM5AAejhs7LWKiBCofSsP1PJq",
+     "Go4xffmuQ1hm3mG1oAXrN1otd7uXCnjPu7aw9PwNYqT4",
+     "GUKtPuc548fpia71QqpDFYGWixYj8hk7hbbCJJwB6w6n",
+     "EV3Uhpu7M3cY7pHsLKBP85Lyu1U8aT3LesrrXBWxVFYQ",
+     "G656F5xvrNnBX4w547rfazEmm8Ppz28W27Bj1a7HKY6A",
+     "CZNwAwWJKQJA8MkyuGMW69UhqEewvu3panmqbhrjxNAu",
+     "DNxE4HaGvxSmTUGrSXa8uyszBfNgj7JLfazdqqzDMxDv",
+     "GqFYbFEntvBkMnG3hgDogXZdgjv4Tfczv82XYKfEZD96",
+     "yCDqobawnJgnSucPPnossoutLhnCkvCruCLZjK5KzC9",
+     "BLWPpfvRbni1yezYVRA6m7VfQEEAY6CZmsuGA9FDaQV8",
+     "FufFSgLhp13Uo9NwAD5XfFa1d3UnhczgeHQDbFXFKDQ",
+     "5ERZQ9b3PVG4ePtubJ2u7S3uxbybiuoFDZaK9mWen9SX",
+     "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4",
+     "FjK1ZPk8yVCL3wi3tShJ1CPULco7YX6dSxY2Ucjp37RF",
+     "54PMCqbcQ498wjxBLn9ix5QvsrHdzXV6imLwfmvPZVnT",
+     "7WsYiuc4BeCiJBAJ3L68oCU7RVVr4iqbgysAekNtYHJB",
+     "7BYdBxdv2MtPk7cQcL4ECaAbMri8Ghj1qPNJFwjoVYo1"
+    ],
+    {
+     "commitment": "finalized",
+     "encoding": "base64",
+     "dataSlice": {
+      "offset": 0,
+      "length": 0
+     }
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:27Z",
+  "observedAt": "2026-12-27T20:49:27Z",
+  "raw": "3d28f88981861e6228fb55cba475bbfb5f357955d25b719e321b2b2a7ec6e1b0.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "CZNwAwWJKQJA8MkyuGMW69UhqEewvu3panmqbhrjxNAu",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-signatures",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:28Z",
+  "observedAt": "2026-12-27T20:49:36Z",
+  "raw": "5c69d61691a06bd4ebebe289b569c07d87d6fb927e801b3bb2d7e89af2e7841c.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getSignaturesForAddress",
+   "params": [
+    "CZNwAwWJKQJA8MkyuGMW69UhqEewvu3panmqbhrjxNAu",
+    {
+     "limit": 100,
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:36Z",
+  "observedAt": "2026-12-27T20:49:37Z",
+  "raw": "473f568da7e183c0c226e05fd15cd30fe72c10de627c43dc996cfdb57a14f217.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "DNxE4HaGvxSmTUGrSXa8uyszBfNgj7JLfazdqqzDMxDv",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-signatures",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:37Z",
+  "observedAt": "2026-12-27T20:49:37Z",
+  "raw": "cd315d4b0800572400fab8f6a08c3341784b963678bce2b2b15d379a5ad500de.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getSignaturesForAddress",
+   "params": [
+    "DNxE4HaGvxSmTUGrSXa8uyszBfNgj7JLfazdqqzDMxDv",
+    {
+     "limit": 100,
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:37Z",
+  "observedAt": "2026-12-27T20:49:38Z",
+  "raw": "c742ddc5e1d1eb4de40f6919a6b82fe59e32741403dc3bb7ce5a73b0dbac60ca.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "GqFYbFEntvBkMnG3hgDogXZdgjv4Tfczv82XYKfEZD96",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-signatures",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:38Z",
+  "observedAt": "2026-12-27T20:49:38Z",
+  "raw": "87abd21f970cc79de067a26552cdc1e164994ccddc192467d75833046c14af0c.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getSignaturesForAddress",
+   "params": [
+    "GqFYbFEntvBkMnG3hgDogXZdgjv4Tfczv82XYKfEZD96",
+    {
+     "limit": 100,
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:38Z",
+  "observedAt": "2026-12-27T20:49:39Z",
+  "raw": "64d581e89b36a465a55f0256c37c5af6cec5ab8000eebb1b6df64366dba12b7a.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "yCDqobawnJgnSucPPnossoutLhnCkvCruCLZjK5KzC9",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:39Z",
+  "observedAt": "2026-12-27T20:49:39Z",
+  "raw": "9dafb59e5e9e67febe9327696492191c14d46417bd2cceca5e517d504547bff4.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "BLWPpfvRbni1yezYVRA6m7VfQEEAY6CZmsuGA9FDaQV8",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:40Z",
+  "observedAt": "2026-12-27T20:49:40Z",
+  "raw": "054fdd37f3343d54d722307c2d465cc1268bc8bc585a0658b1fab8183eccdccc.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "FufFSgLhp13Uo9NwAD5XfFa1d3UnhczgeHQDbFXFKDQ",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:40Z",
+  "observedAt": "2026-12-27T20:49:40Z",
+  "raw": "4d67f496c36445223f4c21dfe8ff8e431548cf449f50e0ab7000bb903f4e4123.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "5ERZQ9b3PVG4ePtubJ2u7S3uxbybiuoFDZaK9mWen9SX",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:41Z",
+  "observedAt": "2026-12-27T20:49:41Z",
+  "raw": "b018f0a4be44b715eaa7ab16c01df6368f30b69fb48770c0b4557ec5f49c8e7f.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:41Z",
+  "observedAt": "2026-12-27T20:49:41Z",
+  "raw": "28e29f6a2fad6581e4c0b333c8ef610f0f9527920b6361b8d3cd5c198fb940a9.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "FjK1ZPk8yVCL3wi3tShJ1CPULco7YX6dSxY2Ucjp37RF",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:42Z",
+  "observedAt": "2026-12-27T20:49:42Z",
+  "raw": "eb66462f9ae6c11b80c94316c25588fd1e35ef58c082de9f098896fea8d72f4e.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "54PMCqbcQ498wjxBLn9ix5QvsrHdzXV6imLwfmvPZVnT",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:42Z",
+  "observedAt": "2026-12-27T20:49:42Z",
+  "raw": "881e809eb5333d19e38b8eea64326cb5141ec8c8ccf29eed1075e6a4ec575a92.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "7WsYiuc4BeCiJBAJ3L68oCU7RVVr4iqbgysAekNtYHJB",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "solana-vault",
+  "source": "https://api.mainnet-beta.solana.com",
+  "method": "POST",
+  "http": 200,
+  "startedAt": "2026-12-27T20:49:43Z",
+  "observedAt": "2026-12-27T20:49:43Z",
+  "raw": "39fc269bb298a52c136ce926b6985de36c088723a23eb314f3fa8f7bfbc1a957.json",
+  "request": {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "getTokenAccountsByOwner",
+   "params": [
+    "7BYdBxdv2MtPk7cQcL4ECaAbMri8Ghj1qPNJFwjoVYo1",
+    {
+     "mint": "So11111111111111111111111111111111111111112"
+    },
+    {
+     "encoding": "jsonParsed",
+     "commitment": "finalized"
+    }
+   ]
+  }
+ }
+]
